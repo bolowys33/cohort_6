@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: blue;
+  color: white;
+  height: 70px;
+}
+
+h1 {
+  font-size: 30px;
+  padding: 20px;
+  display: inline-block;
+  width: 80%;
+}
+
+nav {
+  display: inline-block;
+}
+
+span {
+  margin-left: 20px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  height: 80px;
+}
+
+p {
+  font-size: 20px;
+  padding: 25px;
+  text-align: center;
+}
+
+main {
+  height: 700px;
+}
